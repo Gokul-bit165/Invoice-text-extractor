@@ -3,7 +3,7 @@ from doctr.models import ocr_predictor
 import torch
 
 # --- Configuration ---
-IMAGE_PATH = "my_photo_grayscale.jpg"
+IMAGE_PATH = r"C:\Users\Admin\varun\nanonets-2\processed_images\my_photo_blurred.png"
 DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
 
 print(f"Using device: {DEVICE}")
